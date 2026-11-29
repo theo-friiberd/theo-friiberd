@@ -4,7 +4,7 @@ I build open-source projects: games and web apps. I care about things that are f
 
 ## What I'm working on
 
-- 🔥 **[CinderGear: Abyssal Descent](https://github.com/FriiBerd-Development/CinderGear)** is a retro action-roguelite in one HTML file, with 50 open-world floors, missions, A* enemy AI and anime-style boss cutscenes. [Play it here](https://friiberd-development.github.io/cindergear/).
+- 🔥 **[CinderGear: Abyssal Descent](https://github.com/FriiBerd-Development/CinderGear)** is a retro action-roguelite in one HTML file, with 50 open-world floors, missions, A* enemy AI and anime-style boss cutscenes. [Play it here](https://friiberd-development.github.io/CinderGear/).
 - 🧪 **[PhySim 3D](https://github.com/FriiBerd-Development)** is another project of mine. Add a one-line description here.
 
 ## How I build
